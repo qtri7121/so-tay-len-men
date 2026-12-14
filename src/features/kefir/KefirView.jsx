@@ -6,6 +6,7 @@ import MetricsGrid from '../../components/shared/MetricsGrid';
 import TankVisual from '../../components/shared/TankVisual';
 import RecipeList from '../../components/shared/RecipeList';
 import KnowledgeTabs from '../../components/shared/KnowledgeTabs';
+import AffiliateSpotlight from '../../components/shared/AffiliateSpotlight';
 import {
   F1_FORMULAS,
   F2_PRESETS,
@@ -567,6 +568,8 @@ export default function KefirView({ onCopy, onCreateReminder }) {
               🖨️ In / Lưu PDF
             </button>
           </div>
+
+          <AffiliateSpotlight productKey="nzmp" />
         </div>
       </div>
 

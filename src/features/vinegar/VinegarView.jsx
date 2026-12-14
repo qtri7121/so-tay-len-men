@@ -6,6 +6,7 @@ import MetricsGrid from '../../components/shared/MetricsGrid';
 import TankVisual from '../../components/shared/TankVisual';
 import RecipeList from '../../components/shared/RecipeList';
 import KnowledgeTabs from '../../components/shared/KnowledgeTabs';
+import AffiliateSpotlight from '../../components/shared/AffiliateSpotlight';
 import {
   NUTRIENT_OPTIONS,
   FERM_ENV_OPTIONS,
@@ -396,6 +397,8 @@ export default function VinegarView({ onCopy, onCreateReminder }) {
               🖨️ In / Lưu PDF
             </button>
           </div>
+
+          <AffiliateSpotlight productKey="rawSugar" />
         </div>
       </div>
 
